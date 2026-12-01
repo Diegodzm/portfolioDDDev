@@ -10,7 +10,9 @@ type GalleryImage = { src: string; alt: string };
 
 export default function ProjectsPage() {
   const { t } = useTranslation();
-  const projects = t.pages.projects.items;
+  const projects = [...t.pages.projects.items].sort(
+    (a, b) => Number(b.kind === "client-production") - Number(a.kind === "client-production"),
+  );
   const [lightboxImages, setLightboxImages] = useState<GalleryImage[] | null>(null);
   const [lightboxIndex, setLightboxIndex] = useState(0);
   const lightboxImage = lightboxImages?.[lightboxIndex] ?? null;

@@ -42,7 +42,7 @@ export default function RootLayout({
 
         <LanguageProvider>
           <Navbar />
-          <main className="relative z-10 pl-20">{children}</main>
+          <main className="relative z-10 pt-14 pl-0 md:pt-0 md:pl-20">{children}</main>
           <Footer />
           <WhatsAppButton />
         </LanguageProvider>

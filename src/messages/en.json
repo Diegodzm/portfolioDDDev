@@ -6,6 +6,8 @@
     "projects": "Projects",
     "contact": "Contact",
     "label": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
     "language": "Language",
     "spanish": "Switch to Spanish",
     "english": "Switch to English"
@@ -63,10 +65,23 @@
       "previousImageLabel": "Previous image",
       "nextImageLabel": "Next image",
       "badges": {
-        "personal": "Personal project · Not in production",
-        "client-production": "Client project · In production"
+        "personal": "In testing",
+        "client-production": "In production"
       },
       "items": [
+        {
+          "title": "Test chatbot",
+          "category": "Chatbot ",
+          "kind": "personal",
+          "href": "https://chatbotest-ebon.vercel.app/",
+          "image": "/projects/chatbotest.png",
+          "imageAlt": "Test chatbot having a conversation in Spanish",
+          "gallery": [],
+          "summary": "Chatbot Gemini API.",
+          "description": "Free Gemini API test chatbot.Project built with Next.js and Tailwind CSS, It tests the Gemini 3.8 and 3.1 Flash.",
+          "technologies": ["Next.js", "Tailwind CSS", "Gemini API 3.8", "Gemini 3.1 Little"],
+          "integrations": ["Gemini API (free)"]
+        },
         {
           "title": "Taller Biciclistas",
           "category": "Web platform · Store & services",

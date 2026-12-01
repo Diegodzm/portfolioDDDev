@@ -6,6 +6,8 @@
     "projects": "Proyectos",
     "contact": "Contacto",
     "label": "Navegación principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
     "language": "Idioma",
     "spanish": "Cambiar a español",
     "english": "Cambiar a inglés"
@@ -63,10 +65,23 @@
       "previousImageLabel": "Imagen anterior",
       "nextImageLabel": "Imagen siguiente",
       "badges": {
-        "personal": "Proyecto propio · No está en producción",
-        "client-production": "Proyecto de cliente · En producción"
+        "personal": "En prueba",
+        "client-production": "En producción"
       },
       "items": [
+        {
+          "title": "Chatbot de prueba",
+          "category": "Chatbot · Inteligencia artificial",
+          "kind": "personal",
+          "href": "https://chatbotest-ebon.vercel.app/",
+          "image": "/projects/chatbotest.png",
+          "imageAlt": "Chatbot de prueba conversando en español",
+          "gallery": [],
+          "summary": "Chatbot Gemini.",
+          "description": "Chatbot de prueba Api gemini gratuita. Proyecto desarrollado con Next.js y Tailwind CSS. Prueba los modelos Gemini 3.8 y 3.1 Little.",
+          "technologies": ["Next.js", "Tailwind CSS", "Gemini API 3.8", "Gemini 3.1 Little"],
+          "integrations": ["Gemini API (gratuita)"]
+        },
         {
           "title": "Taller Biciclistas",
           "category": "Plataforma web · Tienda y servicios",
